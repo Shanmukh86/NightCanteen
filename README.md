@@ -1,6 +1,6 @@
 # Night Canteen Management System
 
-Full-stack implementation based on the project plan document.
+Full-stack implementation.
 
 ## Stack
 - Frontend: React + Vite
